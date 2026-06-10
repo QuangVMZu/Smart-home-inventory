@@ -1,6 +1,8 @@
-# Smart Home Inventory App — HTML Presentation
+# Smart Home Inventory App — Market Analysis Deck
 
-A ready-to-run 12-slide web presentation built with plain HTML, CSS and vanilla JavaScript. This version uses a larger slide canvas and compact bottom-right navigation so the slide content has more space.
+A ready-to-run 12-slide web presentation built with plain HTML, CSS and vanilla JavaScript.
+
+This version keeps the existing visual system from the provided ZIP and updates the deck content using the supplied Markdown files and interview-response sheet. The focus is now market analysis: market pain, user behavior, customer segments, competitor gap, product-market fit, business model and scalability.
 
 ## Folder structure
 
@@ -16,6 +18,10 @@ smart-home-inventory-presentation/
 │   │   ├── built_in_pantry.jpg
 │   │   └── stocked_pantry.jpg
 │   └── icons/
+├── exe.md
+├── week2.md
+├── ThiTruong.md
+├── _Interview Form (Câu trả lời) - Câu trả lời biểu mẫu 1.csv
 └── README.md
 ```
 
@@ -35,21 +41,22 @@ http://localhost:8080
 
 ## Controls
 
-- Compact bottom-right Previous / Next controls
+- Bottom-right Previous / Next controls
 - Left / Right arrow keys
 - `F` toggles fullscreen
 - Escape exits fullscreen normally
 - Language switcher: English / Vietnamese
 - Theme switcher: Light / Dark / Warm Wood
 
+## Content sources
+
+- `exe.md`: full project context and validation notes
+- `week2.md`: English startup problem, solution and quantified benefits
+- `ThiTruong.md`: market size, growth, trends, target segments and competitors
+- `_Interview Form (Câu trả lời) - Câu trả lời biểu mẫu 1.csv`: interview-form responses used for user-behavior and validation slides
+
 ## Notes
 
 - Content is stored in a structured translation object inside `js/main.js`.
-- Theme and language are saved to `localStorage`.
-- The selected slide is also saved to `localStorage`.
-- Visual assets are placed in `assets/images/`.
-
-## Image sources
-
-- `built_in_pantry.jpg`: Wikimedia Commons — Built-in pantry
-- `stocked_pantry.jpg`: Wikimedia Commons — Stocked Pantry
+- Theme, language and selected slide are saved to `localStorage`.
+- The design system and presentation shell are preserved from the provided ZIP.

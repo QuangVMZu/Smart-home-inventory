@@ -6,7 +6,7 @@ const ASSETS = {
 const UI = {
   en: {
     brand: 'Smart Inventory',
-    course: 'Startup Defense Deck',
+    course: 'Market Analysis Deck',
     languageLabel: 'Language',
     themeLabel: 'Theme',
     fullscreen: 'Fullscreen',
@@ -18,7 +18,7 @@ const UI = {
   },
   vi: {
     brand: 'Smart Inventory',
-    course: 'Bài thuyết trình Startup',
+    course: 'Phân tích thị trường',
     languageLabel: 'Ngôn ngữ',
     themeLabel: 'Giao diện',
     fullscreen: 'Toàn màn hình',
@@ -31,349 +31,785 @@ const UI = {
 };
 
 const DECK = {
-  en: [
+  "en": [
     {
-      type: 'cover',
-      marker: 'Cover',
-      eyebrow: 'AI-powered home care',
-      title: 'Smart Home Inventory App',
-      subtitle: 'A warm, hands-free household inventory and expiration tracking system for families and small grocery stores.',
-      tagline: 'Know what you have. Use it before it expires. Rebuy only when needed.',
-      imageLabel: 'Designed around real home routines',
-      pills: ['AI Vision', 'AI Voice', 'Expiry Alerts', 'Shopping List', 'Micro-POS']
+      "type": "cover",
+      "marker": "Market thesis",
+      "eyebrow": "Market analysis deck",
+      "title": "Smart Home Inventory App",
+      "subtitle": "A market-focused startup defense for an AI-powered household inventory and expiry tracking system.",
+      "tagline": "A daily invisible problem at home can become a scalable family-care and micro-retail platform.",
+      "imageLabel": "Built around real home routines",
+      "pills": [
+        "Market pain",
+        "B2C families",
+        "Micro-POS",
+        "AI adoption",
+        "Vietnam-first"
+      ]
     },
     {
-      type: 'problem',
-      marker: 'The problem',
-      eyebrow: 'Everyday friction',
-      title: 'The real issue is not storage. It is remembering.',
-      subtitle: 'Modern families buy more, store more, and forget more. Existing inventory tools fail because they ask busy people to type too much.',
-      cards: [
-        { icon: '🧠', title: 'Cognitive load', text: 'Families must remember the lifecycle of food, medicine, cosmetics and dry goods manually.' },
-        { icon: '🗑️', title: 'Silent waste', text: 'Stockpiling without visibility turns forgotten products into expired products.' },
-        { icon: '⌨️', title: 'Data-entry barrier', text: 'Traditional inventory apps collapse when every item needs typing, date picking and updating.' }
+      "type": "problem",
+      "marker": "Market pain",
+      "eyebrow": "The problem exists before the app",
+      "title": "Families and small shops lose control of what they already own.",
+      "subtitle": "The market pain is not only “expired food”. It is the repeated mental effort of remembering stock, dates and shopping needs.",
+      "cards": [
+        {
+          "icon": "🧠",
+          "title": "Cognitive load",
+          "text": "Households manually remember food, medicine, cosmetics, supplements and dry goods."
+        },
+        {
+          "icon": "🗑️",
+          "title": "Silent waste",
+          "text": "Stockpiling without visibility turns usable products into expired products."
+        },
+        {
+          "icon": "⌨️",
+          "title": "Tracking fatigue",
+          "text": "Manual inventory apps fail because busy users do not want to type every item and date."
+        }
       ],
-      note: 'The product starts by removing the most painful habit: manual input.'
+      "note": "The market gap starts with behavior: people want control, but not another high-effort tool."
     },
     {
-      type: 'why',
-      marker: 'Why it matters',
-      eyebrow: 'Impact at home and store',
-      title: 'Small forgotten items create meaningful financial and health risks.',
-      subtitle: 'The problem appears daily when cooking, checking the fridge, using medicine, or preparing a shopping list — and peaks during weekly stock-up trips.',
-      cards: [
-        { icon: '💸', title: 'Financial waste', text: 'Households can lose 5–10% of shopping spend through expired or duplicated essentials.' },
-        { icon: '🩺', title: 'Health risk', text: 'Expired medicine, supplements and opened cosmetics directly affect family safety.' },
-        { icon: '🏪', title: 'B2B loss', text: 'Small grocery stores lose thin cash flow when expired stock must be discarded.' }
+      "type": "why",
+      "marker": "Why it matters",
+      "eyebrow": "Financial, safety and emotional cost",
+      "title": "The cost of forgetting is small each time — but repeated every week.",
+      "subtitle": "The problem appears during cooking, fridge checks, medicine use and weekend grocery runs, especially when families buy in bulk.",
+      "cards": [
+        {
+          "icon": "💸",
+          "title": "Household waste",
+          "text": "Urban families can lose 5–10% of shopping spend through expired or duplicated essentials."
+        },
+        {
+          "icon": "🩺",
+          "title": "Health and safety",
+          "text": "Expired medicine, supplements and cosmetics create direct household safety concerns."
+        },
+        {
+          "icon": "🏪",
+          "title": "Small-store loss",
+          "text": "Grocery stores with thin cash flow lose capital when unsold stock expires."
+        }
       ],
-      metrics: [
-        { value: 'Daily', label: 'Moments of uncertainty' },
-        { value: 'Weekly', label: 'Stock-up duplication risk' },
-        { value: '5–10%', label: 'Estimated household waste' },
-        { value: '1 phone', label: 'Enough for Micro-POS' }
+      "metrics": [
+        {
+          "value": "Daily",
+          "label": "Need to know what is still usable"
+        },
+        {
+          "value": "Weekly",
+          "label": "Peak duplicate-buying risk"
+        },
+        {
+          "value": "5–10%",
+          "label": "Estimated household shopping loss"
+        },
+        {
+          "value": "B2B",
+          "label": "Expiry loss hits store cash flow"
+        }
       ]
     },
     {
-      type: 'positioning',
-      marker: 'Problem severity',
-      eyebrow: 'Candy • Vitamin • Painkiller',
-      title: 'A vitamin for casual users — a painkiller when input becomes hands-free.',
-      subtitle: 'The same core problem becomes urgent depending on the user segment and the cost of forgetting.',
-      scale: ['Candy', 'Vitamin', 'Painkiller'],
-      segments: [
-        { tag: 'B2C', title: 'Families and busy homemakers', text: 'Starts as a helpful vitamin, then becomes a painkiller by removing the mental burden of “do we still have this?”' },
-        { tag: 'B2B', title: 'Small grocery stores', text: 'A direct painkiller because expiry loss affects cash flow and survival.' }
-      ]
-    },
-    {
-      type: 'solution',
-      marker: 'The solution',
-      eyebrow: 'Smart Home Inventory App',
-      title: 'A calm home assistant that turns scanning and speaking into inventory intelligence.',
-      subtitle: 'Multimodal AI extracts product names and expiry dates, classifies lifecycle, sends reminders and suggests rebuy actions.',
-      features: [
-        { icon: '📷', title: 'AI Vision scan', text: 'Scan labels or barcodes to capture product information quickly.' },
-        { icon: '🎙️', title: 'AI Voice input', text: 'Say natural phrases like “expires at the end of this month”.' },
-        { icon: '🔔', title: 'Smart alerts', text: 'Different reminder logic for fresh food, dry goods, cosmetics and medicine.' },
-        { icon: '🛒', title: 'Auto shopping list', text: 'When an item is empty, move it into a rebuy list.' },
-        { icon: '🏪', title: 'Micro-POS mode', text: 'A mobile-first stock and expiry workflow for small grocery stores.' }
-      ]
-    },
-    {
-      type: 'flow',
-      marker: 'Product flow',
-      eyebrow: 'Compact user journey',
-      title: 'From messy groceries to clear actions in six light steps.',
-      subtitle: 'The workflow is intentionally short, forgiving and human-in-the-loop.',
-      steps: [
-        { icon: '📷', title: 'Scan', text: 'Capture label, barcode or package.' },
-        { icon: '🎙️', title: 'Speak', text: 'Add expiry or quantity by voice.' },
-        { icon: '✅', title: 'Confirm', text: 'Review AI-filled fields quickly.' },
-        { icon: '🗂️', title: 'Track', text: 'Group items by lifecycle and category.' },
-        { icon: '🔔', title: 'Alert', text: 'Notify before risk or expiry.' },
-        { icon: '🛒', title: 'Rebuy', text: 'Move empty items to shopping list.' }
+      "type": "positioning",
+      "marker": "Customer segments",
+      "eyebrow": "Where demand is strongest",
+      "title": "The most attractive users are those with high expiry risk and low patience for manual tracking.",
+      "subtitle": "The same core engine can serve households first, then extend into small retail inventory control.",
+      "scale": [
+        "Low urgency",
+        "Routine need",
+        "High pain"
       ],
-      note: 'Designed to fit daily home routines: one hand, one glance, one confirmation.'
+      "segments": [
+        {
+          "tag": "B2C",
+          "title": "Busy families / parents",
+          "text": "Manage food, milk, medicine and household spending; want less waste and more safety."
+        },
+        {
+          "tag": "B2C+",
+          "title": "Health-conscious users",
+          "text": "Track vitamins, supplements, medicine and cosmetics where expiry risk feels more serious."
+        },
+        {
+          "tag": "B2B",
+          "title": "Small grocery stores",
+          "text": "Need simple date control without adopting a full POS system or extra hardware."
+        }
+      ]
     },
     {
-      type: 'difference',
-      marker: 'Differentiation',
-      eyebrow: 'Why this wins',
-      title: 'The advantage is not “more features”. It is less effort.',
-      subtitle: 'Smart Inventory differentiates through localized AI input, a shared architecture for B2C/B2B, and human confirmation for trust.',
-      features: [
-        { icon: '✍️', title: 'Zero Text-Entry', text: 'Combines image scanning with natural speech so users do not type each item.' },
-        { icon: '🇻🇳', title: 'Vietnamese localization', text: 'Understands Vietnamese date phrases like “nửa năm nữa” or “hạn cuối tháng này”.' },
-        { icon: '🧩', title: 'One core architecture', text: 'The same inventory engine scales from family pantry to small-store Micro-POS.' },
-        { icon: '👤', title: 'Human-in-the-loop', text: 'AI fills data first, users confirm fast, and mistakes become easy to correct.' }
+      "type": "why",
+      "marker": "User behavior",
+      "eyebrow": "Evidence from interview sheet",
+      "title": "Current behavior proves the market needs convenience, not complexity.",
+      "subtitle": "The interview-form sheet shows that most people still rely on memory, notes, storage habits or occasional checking — and many have already experienced expired products.",
+      "cards": [
+        {
+          "icon": "📝",
+          "title": "Manual by default",
+          "text": "10/14 responses mentioned memory, notes, paper, phone notes or storage habits as the current method."
+        },
+        {
+          "icon": "⏳",
+          "title": "Expiry still happens",
+          "text": "11/14 responses mentioned expired, forgotten or wasted household products."
+        },
+        {
+          "icon": "🔁",
+          "title": "Main causes repeat",
+          "text": "Forgetting and overbuying were the most repeated causes behind waste."
+        }
       ],
-      photoLabel: 'Warm UX, practical AI'
-    },
-    {
-      type: 'comparison',
-      marker: 'Quantified benefits',
-      eyebrow: 'Before vs. after',
-      title: 'Clear benefits against manual habits and existing tools.',
-      subtitle: 'The value proposition is measured in time saved, better retention, lower waste and lighter operating cost.',
-      rows: [
-        ['Input time', '30–60 seconds per item', '3–5 seconds with scan + voice'],
-        ['User dropout', '>80% after week one', '<20% with hands-free UX'],
-        ['B2C waste', '5–10% shopping loss from expired goods', 'Up to 95% less forgotten waste'],
-        ['System cost', 'High if AI calls are uncontrolled', 'Hybrid input + free-tier limits'],
-        ['Small-store cost', '150k–300k/month + hardware', '100k–200k/month with smartphone']
+      "metrics": [
+        {
+          "value": "14",
+          "label": "collected interview-form responses"
+        },
+        {
+          "value": "10/14",
+          "label": "manual or memory-based tracking"
+        },
+        {
+          "value": "11/14",
+          "label": "reported expiry or waste cases"
+        },
+        {
+          "value": "13/14",
+          "label": "expressed waste, regret or cost concern"
+        }
       ]
     },
     {
-      type: 'market',
-      marker: 'Market opportunity',
-      eyebrow: 'Emerging & scaling',
-      title: 'A focused entry point between smart home and micro retail.',
-      subtitle: 'The app is positioned at the intersection of home automation, grocery planning, affiliate commerce and lightweight POS for small stores.',
-      markets: [
-        { title: 'B2C families', text: 'Families managing dry goods, milk, cosmetics, medicine and supplements.', points: ['Freemium adoption', 'Affiliate 2–7%', 'Shopping automation'] },
-        { title: 'B2B small grocery', text: 'Small shop owners who need expiry control but avoid complex POS software.', points: ['Micro-SaaS pricing', '100k–200k/month', 'Phone-only workflow'] }
+      "type": "market",
+      "marker": "Market opportunity",
+      "eyebrow": "Emerging & scaling",
+      "title": "The opportunity sits between smart home, grocery planning and micro retail.",
+      "subtitle": "Vietnam is a strong entry market because the product connects home automation, everyday shopping, AI assistance and lightweight POS needs.",
+      "markets": [
+        {
+          "title": "Consumer entry market",
+          "text": "Households managing dry goods, milk, food, medicine, supplements and cosmetics.",
+          "points": [
+            "Freemium adoption",
+            "Affiliate 2–7%",
+            "Shopping-list automation"
+          ]
+        },
+        {
+          "title": "Micro-retail expansion",
+          "text": "Small shop owners who need expiry control but avoid complex POS systems.",
+          "points": [
+            "Micro-SaaS pricing",
+            "100k–200k/month",
+            "Phone-only workflow"
+          ]
+        }
       ],
-      metrics: [
-        { value: '$358M+', label: 'Vietnam smart home estimate' },
-        { value: '9.2%', label: 'Smart home CAGR signal' },
-        { value: '$31B+', label: 'E-commerce scale' }
+      "metrics": [
+        {
+          "value": "$358M–$692M",
+          "label": "Vietnam smart-home market estimate"
+        },
+        {
+          "value": "9.2%",
+          "label": "Smart-home CAGR signal"
+        },
+        {
+          "value": "$31B+",
+          "label": "E-commerce scale for affiliate path"
+        },
+        {
+          "value": "2 markets",
+          "label": "B2C home + B2B micro-store"
+        }
       ]
     },
     {
-      type: 'validation',
-      marker: 'Validation',
-      eyebrow: 'Customer discovery',
-      title: 'Interviews confirmed the pain. The MVP must stay simple.',
-      subtitle: 'The team interviewed students, office workers, homemakers and families, then translated repeated pain points into a broader survey plan.',
-      bigNumber: '13',
-      bigLabel: 'exploratory interviews',
-      insights: [
-        { title: 'Expiry happens often', text: 'Food, medicine, cosmetics and supplements are commonly forgotten.' },
-        { title: 'Current methods are fragile', text: 'People rely on memory, notes, paper or Excel — none alert them automatically.' },
-        { title: 'Automatic reminders are valued', text: 'Most respondents saw expiry alerts as useful, especially for health-related products.' },
-        { title: 'Manual input is the risk', text: 'Some users would avoid the app if adding products takes too much effort.' },
-        { title: 'Expert feedback', text: 'Focus on families with children, frequent medicine users, and expiry reminders before expanding inventory depth.' }
+      "type": "comparison",
+      "marker": "Competitor gap",
+      "eyebrow": "Alternatives do not fully solve adoption",
+      "title": "Existing solutions either cost no money but fail silently, or cost money but feel too heavy.",
+      "subtitle": "The whitespace is a simple, Vietnamese-localized, AI-assisted tool that removes the biggest barrier: data entry.",
+      "rows": [
+        [
+          "Memory / paper notes",
+          "Free and familiar, but easy to forget or lose",
+          "Keeps reminders and shopping actions automatic"
+        ],
+        [
+          "Phone notes / Excel",
+          "Flexible but still manual and hard to maintain",
+          "Turns scan + voice into structured inventory"
+        ],
+        [
+          "Grocery list apps",
+          "Good for buying, weak for expiry lifecycle",
+          "Connects inventory, expiry and rebuy timing"
+        ],
+        [
+          "International inventory apps",
+          "$2–$5/month, manual entry, weak Vietnamese localization",
+          "Vietnamese speech/date understanding by design"
+        ],
+        [
+          "Traditional POS",
+          "150k–300k/month and too complex for small shops",
+          "Micro-POS on one smartphone"
+        ]
       ]
     },
     {
-      type: 'strategy',
-      marker: 'Future + technical strategy',
-      eyebrow: 'Defense-ready architecture',
-      title: 'Expansion is planned, but the MVP stays disciplined.',
-      subtitle: 'The roadmap connects product growth with technical mitigation for AI cost, accuracy and long-term usage.',
-      strategies: [
-        { tag: 'Expansion', title: 'Recommendation engine', text: 'Compare prices and suggest alternatives when a household essential runs out.' },
-        { tag: 'Expansion', title: 'Family sync', text: 'Offline-first local storage with real-time synchronization for shared shopping lists.' },
-        { tag: 'Expansion', title: 'Data insights', text: 'Anonymized trend data can support future FMCG analytics.' },
-        { tag: 'Risk control', title: 'API cost', text: 'Prompt caching, free-tier item limits, and premium-only advanced voice.' },
-        { tag: 'Risk control', title: 'AI accuracy', text: 'Confirmation screen protects against blurry labels and wrong expiry extraction.' },
-        { tag: 'Risk control', title: 'User laziness', text: 'Predictive reminders ask users to mark likely consumed items with one tap.' }
+      "type": "solution",
+      "marker": "Product-market fit",
+      "eyebrow": "Solution as response to market gap",
+      "title": "The product is designed around the reason users abandon existing tools: input friction.",
+      "subtitle": "Every feature maps directly to a market pain found in the problem analysis and interviews.",
+      "features": [
+        {
+          "icon": "📷",
+          "title": "AI Vision scan",
+          "text": "Solves the “I do not want to type product names” barrier."
+        },
+        {
+          "icon": "🎙️",
+          "title": "AI Voice input",
+          "text": "Lets users add dates naturally while unpacking groceries."
+        },
+        {
+          "icon": "🔔",
+          "title": "Expiry reminders",
+          "text": "Targets the repeated forgetting and late discovery problem."
+        },
+        {
+          "icon": "🛒",
+          "title": "Shopping list",
+          "text": "Reduces duplicate buying and supports weekly planning."
+        },
+        {
+          "icon": "🏪",
+          "title": "Micro-POS mode",
+          "text": "Extends the same inventory logic to small grocery stores."
+        }
       ]
     },
     {
-      type: 'closing',
-      marker: 'Closing vision',
-      eyebrow: 'Product vision',
-      title: 'Less waste. Less worry. A calmer home routine.',
-      subtitle: 'Smart Inventory is not just an inventory list. It is a family care layer that helps people remember what matters before it becomes a problem.',
-      quote: 'The winning product is the one that makes responsible household management feel effortless.',
-      pillars: [
-        { title: 'Human-centered AI', text: 'Technology supports habits instead of forcing new ones.' },
-        { title: 'Local-first relevance', text: 'Vietnamese language, shopping habits and small-store reality are built in.' },
-        { title: 'Scalable business path', text: 'B2C adoption, affiliate commerce and Micro-SaaS can grow from one core engine.' }
+      "type": "difference",
+      "marker": "Positioning",
+      "eyebrow": "Differentiation that matters commercially",
+      "title": "Smart Inventory wins by being easier, more local and more expandable.",
+      "subtitle": "The strongest position is not “another inventory app”, but a Vietnam-first household automation layer that can grow into micro retail.",
+      "features": [
+        {
+          "icon": "✍️",
+          "title": "Zero Text-Entry",
+          "text": "Scan + voice reduces input time from 30–60 seconds to 3–5 seconds per item."
+        },
+        {
+          "icon": "🇻🇳",
+          "title": "Vietnamese localization",
+          "text": "Understands local phrases such as “cuối tháng này” or “nửa năm nữa”."
+        },
+        {
+          "icon": "👤",
+          "title": "Human-in-the-loop trust",
+          "text": "AI suggests, users confirm; accuracy risk becomes manageable."
+        },
+        {
+          "icon": "🧩",
+          "title": "Unified B2C/B2B engine",
+          "text": "One architecture can serve homes first and small shops next."
+        }
+      ],
+      "photoLabel": "Warm UX + practical market fit"
+    },
+    {
+      "type": "validation",
+      "marker": "Validation",
+      "eyebrow": "Customer and expert insights",
+      "title": "Validation points to a clear MVP: expiry reminders with near-zero input effort.",
+      "subtitle": "The interview findings and expert feedback both support a narrow first wedge before deeper inventory and retail expansion.",
+      "bigNumber": "14",
+      "bigLabel": "interview-form responses analyzed",
+      "insights": [
+        {
+          "title": "Pain is real",
+          "text": "Most respondents had seen products expire or go to waste, especially food, medicine, cosmetics and supplements."
+        },
+        {
+          "title": "Manual tools are fragile",
+          "text": "Memory, notes, paper and Excel do not create automatic reminders."
+        },
+        {
+          "title": "Health products matter",
+          "text": "Food and medicine were the most mentioned categories for expiry concern."
+        },
+        {
+          "title": "Adoption depends on simplicity",
+          "text": "Users see reminders as useful, but reject tools that require heavy input."
+        },
+        {
+          "title": "Expert advice",
+          "text": "Start with families with children, frequent medicine users, and expiry reminders before broader stock management."
+        }
+      ]
+    },
+    {
+      "type": "strategy",
+      "marker": "Business potential",
+      "eyebrow": "Go-to-market and scalability",
+      "title": "The business can grow from a household habit into commerce and micro-SaaS revenue.",
+      "subtitle": "A focused MVP creates data and usage frequency; then monetization can expand without changing the core inventory engine.",
+      "strategies": [
+        {
+          "tag": "B2C",
+          "title": "Freemium app",
+          "text": "Start with free expiry tracking and limited items to build household adoption."
+        },
+        {
+          "tag": "Premium",
+          "title": "Family sync",
+          "text": "Charge for shared inventory, multi-device reminders and household collaboration."
+        },
+        {
+          "tag": "Commerce",
+          "title": "Affiliate rebuy",
+          "text": "Suggest Shopee, GrabMart or supermarket options when items run out."
+        },
+        {
+          "tag": "B2B",
+          "title": "Micro-SaaS",
+          "text": "Offer small grocery stores a 100k–200k/month smartphone-based expiry workflow."
+        },
+        {
+          "tag": "Partners",
+          "title": "Retail ecosystem",
+          "text": "Partner with groceries, supermarkets and smart-home brands for acquisition."
+        },
+        {
+          "tag": "Defense",
+          "title": "Risk mitigation",
+          "text": "Control API cost, AI accuracy and user laziness through limits, confirmation and predictive reminders."
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "marker": "Market vision",
+      "eyebrow": "Final thesis",
+      "title": "This is not just an inventory app — it is a market wedge into smarter household management.",
+      "subtitle": "Smart Inventory turns a daily invisible problem into an automated habit, then expands from family care to shopping commerce and micro retail operations.",
+      "quote": "The winning market opportunity is the one that makes responsible household management feel effortless.",
+      "pillars": [
+        {
+          "title": "Clear pain",
+          "text": "Waste, safety risk and forgotten stock appear in daily home routines."
+        },
+        {
+          "title": "Clear adoption logic",
+          "text": "AI scan + voice solves the main reason users abandon manual tools."
+        },
+        {
+          "title": "Clear growth path",
+          "text": "B2C adoption, affiliate commerce and B2B Micro-POS grow from the same engine."
+        }
       ]
     }
   ],
-  vi: [
+  "vi": [
     {
-      type: 'cover',
-      marker: 'Mở đầu',
-      eyebrow: 'Chăm sóc gia đình bằng AI',
-      title: 'Smart Home Inventory App',
-      subtitle: 'Ứng dụng quản lý đồ dùng và hạn sử dụng bằng AI, dành cho gia đình và tiệm tạp hóa nhỏ.',
-      tagline: 'Biết nhà còn gì. Dùng trước khi hết hạn. Mua lại đúng lúc cần.',
-      imageLabel: 'Thiết kế xoay quanh nhịp sống gia đình',
-      pills: ['AI Vision', 'AI Voice', 'Nhắc hạn', 'Danh sách mua sắm', 'Micro-POS']
+      "type": "cover",
+      "marker": "Luận điểm thị trường",
+      "eyebrow": "Bài thuyết trình phân tích thị trường",
+      "title": "Smart Home Inventory App",
+      "subtitle": "Bài defense startup tập trung vào thị trường cho ứng dụng AI quản lý đồ dùng gia đình và hạn sử dụng.",
+      "tagline": "Một vấn đề vô hình hằng ngày trong gia đình có thể trở thành nền tảng chăm sóc gia đình và bán lẻ siêu nhỏ.",
+      "imageLabel": "Xây quanh thói quen sinh hoạt thật",
+      "pills": [
+        "Nỗi đau thị trường",
+        "Gia đình B2C",
+        "Micro-POS",
+        "Ứng dụng AI",
+        "Vietnam-first"
+      ]
     },
     {
-      type: 'problem',
-      marker: 'Vấn đề',
-      eyebrow: 'Ma sát hằng ngày',
-      title: 'Vấn đề thật sự không phải là cất đồ. Mà là phải nhớ quá nhiều.',
-      subtitle: 'Gia đình hiện đại mua nhiều hơn, tích trữ nhiều hơn và cũng dễ quên hơn. Các app quản lý kho thất bại vì bắt người bận rộn nhập liệu quá nhiều.',
-      cards: [
-        { icon: '🧠', title: 'Gánh nặng nhận thức', text: 'Người quản lý gia đình phải tự nhớ vòng đời của thực phẩm, thuốc, mỹ phẩm và đồ khô.' },
-        { icon: '🗑️', title: 'Lãng phí thầm lặng', text: 'Tích trữ mà không kiểm soát khiến sản phẩm bị quên đến lúc hết hạn.' },
-        { icon: '⌨️', title: 'Rào cản nhập liệu', text: 'App truyền thống dễ bị bỏ vì người dùng phải gõ tên, chọn ngày và cập nhật từng món.' }
+      "type": "problem",
+      "marker": "Nỗi đau thị trường",
+      "eyebrow": "Vấn đề tồn tại trước sản phẩm",
+      "title": "Gia đình và tiệm nhỏ mất kiểm soát với những thứ mình đã có.",
+      "subtitle": "Nỗi đau thị trường không chỉ là “đồ hết hạn”. Đó là việc phải liên tục nhớ tồn kho, hạn dùng và nhu cầu mua sắm.",
+      "cards": [
+        {
+          "icon": "🧠",
+          "title": "Gánh nặng nhận thức",
+          "text": "Gia đình phải tự nhớ thực phẩm, thuốc, mỹ phẩm, thực phẩm chức năng và đồ khô."
+        },
+        {
+          "icon": "🗑️",
+          "title": "Lãng phí thầm lặng",
+          "text": "Tích trữ mà không nhìn thấy tồn kho khiến đồ còn dùng được thành đồ hết hạn."
+        },
+        {
+          "icon": "⌨️",
+          "title": "Mệt vì nhập liệu",
+          "text": "App quản lý kho thủ công thất bại vì người bận rộn không muốn gõ từng món và hạn dùng."
+        }
       ],
-      note: 'Sản phẩm bắt đầu bằng việc loại bỏ thói quen đau nhất: nhập liệu thủ công.'
+      "note": "Khoảng trống thị trường bắt đầu từ hành vi: người dùng muốn kiểm soát, nhưng không muốn thêm một công cụ tốn công."
     },
     {
-      type: 'why',
-      marker: 'Vì sao quan trọng',
-      eyebrow: 'Tác động trong nhà và cửa hàng',
-      title: 'Những món đồ bị quên tạo ra rủi ro tài chính và sức khỏe đáng kể.',
-      subtitle: 'Vấn đề xuất hiện hằng ngày khi nấu ăn, mở tủ lạnh, dùng thuốc hoặc chuẩn bị đi chợ — và tăng mạnh vào các chuyến mua sắm cuối tuần.',
-      cards: [
-        { icon: '💸', title: 'Lãng phí tài chính', text: 'Gia đình có thể mất 5–10% chi tiêu mua sắm vì đồ hết hạn hoặc mua trùng.' },
-        { icon: '🩺', title: 'Rủi ro sức khỏe', text: 'Thuốc, thực phẩm chức năng và mỹ phẩm quá hạn ảnh hưởng trực tiếp đến an toàn gia đình.' },
-        { icon: '🏪', title: 'Tổn thất B2B', text: 'Tiệm tạp hóa nhỏ chịu lỗ trực tiếp khi phải hủy hàng tồn hết hạn.' }
+      "type": "why",
+      "marker": "Vì sao quan trọng",
+      "eyebrow": "Chi phí tài chính, an toàn và cảm xúc",
+      "title": "Cái giá của việc quên có vẻ nhỏ từng lần — nhưng lặp lại mỗi tuần.",
+      "subtitle": "Vấn đề xuất hiện khi nấu ăn, mở tủ lạnh, dùng thuốc và đi chợ cuối tuần, nhất là khi gia đình mua tích trữ.",
+      "cards": [
+        {
+          "icon": "💸",
+          "title": "Lãng phí gia đình",
+          "text": "Gia đình đô thị có thể mất 5–10% chi tiêu mua sắm vì đồ hết hạn hoặc mua trùng."
+        },
+        {
+          "icon": "🩺",
+          "title": "Sức khỏe và an toàn",
+          "text": "Thuốc, thực phẩm chức năng và mỹ phẩm hết hạn tạo rủi ro trực tiếp trong gia đình."
+        },
+        {
+          "icon": "🏪",
+          "title": "Tổn thất tiệm nhỏ",
+          "text": "Tiệm tạp hóa có dòng vốn mỏng chịu lỗ khi hàng tồn không bán kịp và hết hạn."
+        }
       ],
-      metrics: [
-        { value: 'Hằng ngày', label: 'Khoảnh khắc không chắc còn gì' },
-        { value: 'Hằng tuần', label: 'Rủi ro mua trùng khi tích trữ' },
-        { value: '5–10%', label: 'Ước tính lãng phí gia đình' },
-        { value: '1 điện thoại', label: 'Đủ cho Micro-POS' }
+      "metrics": [
+        {
+          "value": "Hằng ngày",
+          "label": "Cần biết món nào còn dùng được"
+        },
+        {
+          "value": "Hằng tuần",
+          "label": "Rủi ro mua trùng tăng cao"
+        },
+        {
+          "value": "5–10%",
+          "label": "Ước tính thất thoát chi tiêu"
+        },
+        {
+          "value": "B2B",
+          "label": "Hết hạn ảnh hưởng dòng tiền cửa hàng"
+        }
       ]
     },
     {
-      type: 'positioning',
-      marker: 'Mức độ vấn đề',
-      eyebrow: 'Candy • Vitamin • Painkiller',
-      title: 'Là vitamin với người dùng nhẹ — nhưng thành painkiller khi nhập liệu rảnh tay.',
-      subtitle: 'Cùng một vấn đề sẽ trở nên cấp thiết hơn tùy vào nhóm người dùng và cái giá của việc quên.',
-      scale: ['Candy', 'Vitamin', 'Painkiller'],
-      segments: [
-        { tag: 'B2C', title: 'Gia đình và người nội trợ bận rộn', text: 'Ban đầu là công cụ hữu ích, sau đó thành painkiller vì giảm áp lực “nhà còn món này không?”' },
-        { tag: 'B2B', title: 'Tiệm tạp hóa nhỏ', text: 'Là painkiller thật sự vì hàng hết hạn ảnh hưởng trực tiếp đến dòng tiền và sự sống còn.' }
-      ]
-    },
-    {
-      type: 'solution',
-      marker: 'Giải pháp',
-      eyebrow: 'Smart Home Inventory App',
-      title: 'Một trợ lý gia đình nhẹ nhàng, biến quét và nói thành dữ liệu quản lý thông minh.',
-      subtitle: 'AI đa phương thức trích xuất tên sản phẩm và hạn sử dụng, phân loại vòng đời, nhắc hạn và gợi ý mua lại.',
-      features: [
-        { icon: '📷', title: 'Quét bằng AI Vision', text: 'Quét nhãn hoặc barcode để lấy thông tin sản phẩm nhanh.' },
-        { icon: '🎙️', title: 'Nhập bằng AI Voice', text: 'Nói tự nhiên như “hạn cuối tháng này” hoặc “nửa năm nữa”.' },
-        { icon: '🔔', title: 'Nhắc hạn thông minh', text: 'Logic nhắc khác nhau cho đồ tươi, đồ khô, mỹ phẩm và thuốc.' },
-        { icon: '🛒', title: 'Danh sách mua sắm tự động', text: 'Khi món đồ hết, hệ thống gợi ý đưa vào danh sách mua lại.' },
-        { icon: '🏪', title: 'Chế độ Micro-POS', text: 'Luồng nhập kho và quản lý date nhanh trên điện thoại cho tiệm nhỏ.' }
-      ]
-    },
-    {
-      type: 'flow',
-      marker: 'Luồng sản phẩm',
-      eyebrow: 'Hành trình ngắn gọn',
-      title: 'Từ túi đồ lộn xộn đến hành động rõ ràng trong sáu bước nhẹ.',
-      subtitle: 'Luồng sử dụng được thiết kế ngắn, dễ sửa và có bước xác nhận của con người.',
-      steps: [
-        { icon: '📷', title: 'Quét', text: 'Chụp nhãn, barcode hoặc bao bì.' },
-        { icon: '🎙️', title: 'Nói', text: 'Thêm hạn sử dụng hoặc số lượng bằng giọng nói.' },
-        { icon: '✅', title: 'Xác nhận', text: 'Kiểm tra nhanh thông tin AI điền sẵn.' },
-        { icon: '🗂️', title: 'Theo dõi', text: 'Nhóm sản phẩm theo vòng đời và danh mục.' },
-        { icon: '🔔', title: 'Nhắc', text: 'Thông báo trước khi rủi ro hoặc hết hạn.' },
-        { icon: '🛒', title: 'Mua lại', text: 'Đưa món đã hết vào danh sách đi chợ.' }
+      "type": "positioning",
+      "marker": "Phân khúc khách hàng",
+      "eyebrow": "Nơi nhu cầu mạnh nhất",
+      "title": "Nhóm hấp dẫn nhất là người có rủi ro hết hạn cao và ít kiên nhẫn với thao tác thủ công.",
+      "subtitle": "Cùng một engine lõi có thể bắt đầu từ gia đình, sau đó mở rộng sang quản lý date cho tiệm nhỏ.",
+      "scale": [
+        "Ít cấp thiết",
+        "Nhu cầu lặp lại",
+        "Nỗi đau cao"
       ],
-      note: 'Phù hợp thói quen gia đình: một tay thao tác, một lần nhìn, một lần xác nhận.'
+      "segments": [
+        {
+          "tag": "B2C",
+          "title": "Gia đình bận rộn / phụ huynh",
+          "text": "Quản lý thực phẩm, sữa, thuốc và chi tiêu gia đình; muốn giảm lãng phí và tăng an toàn."
+        },
+        {
+          "tag": "B2C+",
+          "title": "Người quan tâm sức khỏe",
+          "text": "Theo dõi vitamin, thực phẩm chức năng, thuốc và mỹ phẩm vì rủi ro hết hạn nghiêm trọng hơn."
+        },
+        {
+          "tag": "B2B",
+          "title": "Tiệm tạp hóa nhỏ",
+          "text": "Cần kiểm soát date đơn giản, không muốn dùng POS phức tạp hoặc mua thêm phần cứng."
+        }
+      ]
     },
     {
-      type: 'difference',
-      marker: 'Điểm khác biệt',
-      eyebrow: 'Vì sao có lợi thế',
-      title: 'Lợi thế không nằm ở “nhiều tính năng hơn”. Mà là ít công sức hơn.',
-      subtitle: 'Smart Inventory khác biệt nhờ nhập liệu AI bản địa hóa, kiến trúc dùng chung cho B2C/B2B và xác nhận nhanh để tạo sự tin cậy.',
-      features: [
-        { icon: '✍️', title: 'Không cần gõ thủ công', text: 'Kết hợp quét ảnh và giọng nói tự nhiên để người dùng không phải nhập từng món.' },
-        { icon: '🇻🇳', title: 'Bản địa hóa tiếng Việt', text: 'Hiểu cách nói ngày tháng kiểu Việt Nam như “nửa năm nữa”, “hạn cuối tháng này”.' },
-        { icon: '🧩', title: 'Một kiến trúc lõi', text: 'Cùng engine quản lý kho có thể mở rộng từ tủ lạnh gia đình đến Micro-POS.' },
-        { icon: '👤', title: 'Con người xác nhận', text: 'AI điền trước, người dùng xác nhận nhanh, lỗi nhận diện dễ sửa.' }
+      "type": "why",
+      "marker": "Hành vi người dùng",
+      "eyebrow": "Dữ liệu từ sheet phỏng vấn",
+      "title": "Hành vi hiện tại cho thấy thị trường cần sự tiện lợi, không cần thêm phức tạp.",
+      "subtitle": "Sheet phỏng vấn cho thấy đa số vẫn dựa vào trí nhớ, ghi chú, thói quen cất đồ hoặc thỉnh thoảng kiểm tra — và nhiều người đã gặp đồ hết hạn.",
+      "cards": [
+        {
+          "icon": "📝",
+          "title": "Mặc định là thủ công",
+          "text": "10/14 câu trả lời nhắc đến trí nhớ, ghi chú, giấy, note điện thoại hoặc thói quen cất đồ."
+        },
+        {
+          "icon": "⏳",
+          "title": "Hết hạn vẫn xảy ra",
+          "text": "11/14 câu trả lời nhắc đến sản phẩm bị hết hạn, bị quên hoặc phải bỏ đi."
+        },
+        {
+          "icon": "🔁",
+          "title": "Nguyên nhân lặp lại",
+          "text": "Quên và mua quá nhiều là hai nguyên nhân xuất hiện nhiều nhất phía sau lãng phí."
+        }
       ],
-      photoLabel: 'UX ấm áp, AI thực dụng'
-    },
-    {
-      type: 'comparison',
-      marker: 'Lợi ích định lượng',
-      eyebrow: 'Trước và sau',
-      title: 'Lợi ích rõ ràng so với thói quen thủ công và công cụ hiện có.',
-      subtitle: 'Giá trị được đo bằng thời gian tiết kiệm, khả năng duy trì sử dụng, giảm lãng phí và chi phí vận hành nhẹ hơn.',
-      rows: [
-        ['Thời gian nhập liệu', '30–60 giây cho mỗi sản phẩm', '3–5 giây bằng quét + nói'],
-        ['Tỷ lệ bỏ cuộc', '>80% sau tuần đầu', '<20% nhờ trải nghiệm rảnh tay'],
-        ['Lãng phí B2C', 'Mất 5–10% chi tiêu vì đồ hết hạn', 'Giảm đến 95% đồ bị quên phải bỏ'],
-        ['Chi phí hệ thống', 'Cao nếu gọi AI không kiểm soát', 'Hybrid input + giới hạn tài khoản miễn phí'],
-        ['Chi phí tiệm nhỏ', '150k–300k/tháng + phần cứng', '100k–200k/tháng bằng smartphone']
+      "metrics": [
+        {
+          "value": "14",
+          "label": "phản hồi phỏng vấn đã thu thập"
+        },
+        {
+          "value": "10/14",
+          "label": "quản lý bằng trí nhớ hoặc thủ công"
+        },
+        {
+          "value": "11/14",
+          "label": "gặp hết hạn hoặc lãng phí"
+        },
+        {
+          "value": "13/14",
+          "label": "có cảm giác tiếc, phí hoặc lo chi phí"
+        }
       ]
     },
     {
-      type: 'market',
-      marker: 'Cơ hội thị trường',
-      eyebrow: 'Đang phát triển mạnh',
-      title: 'Một điểm vào tập trung giữa smart home và bán lẻ siêu nhỏ.',
-      subtitle: 'Ứng dụng nằm ở giao điểm của tự động hóa gia đình, lập kế hoạch mua sắm, affiliate commerce và POS gọn nhẹ cho tiệm nhỏ.',
-      markets: [
-        { title: 'Gia đình B2C', text: 'Gia đình cần quản lý đồ khô, sữa, mỹ phẩm, thuốc và thực phẩm chức năng.', points: ['Freemium để mở rộng', 'Affiliate 2–7%', 'Tự động hóa mua sắm'] },
-        { title: 'Tiệm tạp hóa B2B', text: 'Chủ tiệm nhỏ cần kiểm soát hạn dùng nhưng ngại phần mềm POS phức tạp.', points: ['Micro-SaaS', '100k–200k/tháng', 'Chỉ cần điện thoại'] }
+      "type": "market",
+      "marker": "Cơ hội thị trường",
+      "eyebrow": "Đang phát triển mạnh",
+      "title": "Cơ hội nằm giữa smart home, lập kế hoạch mua sắm và bán lẻ siêu nhỏ.",
+      "subtitle": "Việt Nam là thị trường vào phù hợp vì sản phẩm kết nối tự động hóa gia đình, mua sắm hằng ngày, AI assistant và nhu cầu POS gọn nhẹ.",
+      "markets": [
+        {
+          "title": "Thị trường người dùng gia đình",
+          "text": "Gia đình quản lý đồ khô, sữa, thực phẩm, thuốc, thực phẩm chức năng và mỹ phẩm.",
+          "points": [
+            "Freemium để mở rộng",
+            "Affiliate 2–7%",
+            "Tự động hóa danh sách mua sắm"
+          ]
+        },
+        {
+          "title": "Mở rộng sang tiệm nhỏ",
+          "text": "Chủ tiệm nhỏ cần kiểm soát hạn dùng nhưng ngại hệ thống POS phức tạp.",
+          "points": [
+            "Micro-SaaS",
+            "100k–200k/tháng",
+            "Chỉ cần điện thoại"
+          ]
+        }
       ],
-      metrics: [
-        { value: '$358M+', label: 'Ước tính smart home Việt Nam' },
-        { value: '9.2%', label: 'Tín hiệu CAGR smart home' },
-        { value: '$31B+', label: 'Quy mô TMĐT' }
+      "metrics": [
+        {
+          "value": "$358M–$692M",
+          "label": "ước tính smart home Việt Nam"
+        },
+        {
+          "value": "9.2%",
+          "label": "tín hiệu CAGR smart home"
+        },
+        {
+          "value": "$31B+",
+          "label": "quy mô TMĐT cho affiliate"
+        },
+        {
+          "value": "2 thị trường",
+          "label": "B2C gia đình + B2B tiệm nhỏ"
+        }
       ]
     },
     {
-      type: 'validation',
-      marker: 'Kiểm chứng',
-      eyebrow: 'Khám phá khách hàng',
-      title: 'Phỏng vấn xác nhận nỗi đau. MVP phải thật đơn giản.',
-      subtitle: 'Nhóm đã phỏng vấn sinh viên, nhân viên văn phòng, người nội trợ và người có gia đình, sau đó chuyển insight lặp lại thành kế hoạch khảo sát rộng hơn.',
-      bigNumber: '13',
-      bigLabel: 'cuộc phỏng vấn khám phá',
-      insights: [
-        { title: 'Hết hạn xảy ra thường xuyên', text: 'Thực phẩm, thuốc, mỹ phẩm và thực phẩm chức năng là nhóm dễ bị quên.' },
-        { title: 'Cách hiện tại rất mong manh', text: 'Người dùng dựa vào trí nhớ, ghi chú, giấy hoặc Excel — nhưng không có cảnh báo tự động.' },
-        { title: 'Nhắc hạn tự động có giá trị', text: 'Đa số thấy tính năng nhắc hạn hữu ích, đặc biệt với sản phẩm liên quan sức khỏe.' },
-        { title: 'Nhập liệu thủ công là rủi ro', text: 'Một số người sẽ không dùng nếu thao tác thêm sản phẩm quá tốn công.' },
-        { title: 'Phản hồi chuyên gia', text: 'Nên tập trung vào gia đình có con nhỏ, người dùng thuốc thường xuyên và tính năng nhắc hạn trước khi mở rộng quản lý kho sâu.' }
+      "type": "comparison",
+      "marker": "Khoảng trống đối thủ",
+      "eyebrow": "Giải pháp hiện tại chưa giải quyết được adoption",
+      "title": "Giải pháp hiện tại hoặc miễn phí nhưng dễ thất bại, hoặc có phí nhưng quá nặng.",
+      "subtitle": "Khoảng trống là một công cụ đơn giản, bản địa hóa tiếng Việt, có AI hỗ trợ và loại bỏ rào cản lớn nhất: nhập liệu.",
+      "rows": [
+        [
+          "Trí nhớ / ghi chú giấy",
+          "Miễn phí và quen thuộc, nhưng dễ quên hoặc thất lạc",
+          "Tự động nhắc hạn và gợi ý hành động mua lại"
+        ],
+        [
+          "Ghi chú điện thoại / Excel",
+          "Linh hoạt nhưng vẫn thủ công và khó duy trì",
+          "Biến quét + nói thành dữ liệu tồn kho có cấu trúc"
+        ],
+        [
+          "App danh sách mua sắm",
+          "Hỗ trợ mua hàng, nhưng yếu về vòng đời hạn sử dụng",
+          "Kết nối tồn kho, hạn dùng và thời điểm mua lại"
+        ],
+        [
+          "App quản lý kho quốc tế",
+          "$2–$5/tháng, nhập tay, yếu bản địa hóa tiếng Việt",
+          "Thiết kế từ đầu cho giọng nói và ngày tháng tiếng Việt"
+        ],
+        [
+          "POS truyền thống",
+          "150k–300k/tháng và quá phức tạp với tiệm nhỏ",
+          "Micro-POS trên một chiếc smartphone"
+        ]
       ]
     },
     {
-      type: 'strategy',
-      marker: 'Mở rộng + kỹ thuật',
-      eyebrow: 'Kiến trúc sẵn sàng bảo vệ',
-      title: 'Có kế hoạch mở rộng, nhưng MVP vẫn phải tập trung.',
-      subtitle: 'Roadmap kết nối tăng trưởng sản phẩm với chiến lược giảm rủi ro về chi phí AI, độ chính xác và thói quen sử dụng dài hạn.',
-      strategies: [
-        { tag: 'Mở rộng', title: 'Recommendation engine', text: 'So sánh giá và gợi ý lựa chọn thay thế khi đồ dùng gia đình hết.' },
-        { tag: 'Mở rộng', title: 'Đồng bộ gia đình', text: 'Offline-first với đồng bộ thời gian thực cho danh sách mua sắm chung.' },
-        { tag: 'Mở rộng', title: 'Data insights', text: 'Dữ liệu xu hướng đã ẩn danh có thể phục vụ phân tích FMCG trong tương lai.' },
-        { tag: 'Kiểm soát rủi ro', title: 'Chi phí API', text: 'Caching prompt, giới hạn item miễn phí và chỉ mở voice nâng cao cho Premium.' },
-        { tag: 'Kiểm soát rủi ro', title: 'Độ chính xác AI', text: 'Màn hình xác nhận giúp xử lý nhãn mờ hoặc AI đọc sai hạn sử dụng.' },
-        { tag: 'Kiểm soát rủi ro', title: 'Người dùng lười cập nhật', text: 'Nhắc dự đoán tiêu thụ để đánh dấu món có thể đã hết chỉ bằng một chạm.' }
+      "type": "solution",
+      "marker": "Product-market fit",
+      "eyebrow": "Giải pháp trả lời khoảng trống thị trường",
+      "title": "Sản phẩm được thiết kế quanh lý do người dùng bỏ app hiện tại: ma sát nhập liệu.",
+      "subtitle": "Mỗi tính năng đều gắn trực tiếp với nỗi đau thị trường được ghi nhận trong phân tích vấn đề và phỏng vấn.",
+      "features": [
+        {
+          "icon": "📷",
+          "title": "Quét bằng AI Vision",
+          "text": "Giải quyết rào cản “không muốn gõ tên sản phẩm”."
+        },
+        {
+          "icon": "🎙️",
+          "title": "Nhập bằng AI Voice",
+          "text": "Cho phép thêm hạn dùng tự nhiên khi đang cất đồ."
+        },
+        {
+          "icon": "🔔",
+          "title": "Nhắc hạn sử dụng",
+          "text": "Đánh vào vấn đề quên và phát hiện quá muộn."
+        },
+        {
+          "icon": "🛒",
+          "title": "Danh sách mua sắm",
+          "text": "Giảm mua trùng và hỗ trợ lập kế hoạch đi chợ cuối tuần."
+        },
+        {
+          "icon": "🏪",
+          "title": "Chế độ Micro-POS",
+          "text": "Mở rộng logic tồn kho cho tiệm tạp hóa nhỏ."
+        }
       ]
     },
     {
-      type: 'closing',
-      marker: 'Tầm nhìn kết thúc',
-      eyebrow: 'Tầm nhìn sản phẩm',
-      title: 'Bớt lãng phí. Bớt lo. Nhịp sống gia đình nhẹ hơn.',
-      subtitle: 'Smart Inventory không chỉ là danh sách đồ dùng. Đây là lớp chăm sóc gia đình giúp mọi người nhớ điều quan trọng trước khi nó trở thành vấn đề.',
-      quote: 'Sản phẩm thắng cuộc là sản phẩm khiến việc quản lý gia đình có trách nhiệm trở nên nhẹ nhàng.',
-      pillars: [
-        { title: 'AI lấy con người làm trung tâm', text: 'Công nghệ hỗ trợ thói quen, không ép người dùng học lại từ đầu.' },
-        { title: 'Phù hợp thực tế Việt Nam', text: 'Ngôn ngữ, thói quen mua sắm và bối cảnh tiệm nhỏ được đưa vào sản phẩm.' },
-        { title: 'Đường tăng trưởng rõ ràng', text: 'B2C, affiliate commerce và Micro-SaaS có thể phát triển từ một engine lõi.' }
+      "type": "difference",
+      "marker": "Định vị",
+      "eyebrow": "Khác biệt có ý nghĩa thương mại",
+      "title": "Smart Inventory thắng nhờ dễ hơn, bản địa hơn và dễ mở rộng hơn.",
+      "subtitle": "Vị trí mạnh nhất không phải “một app tồn kho nữa”, mà là lớp tự động hóa gia đình Vietnam-first có thể mở rộng sang bán lẻ nhỏ.",
+      "features": [
+        {
+          "icon": "✍️",
+          "title": "Không cần gõ thủ công",
+          "text": "Quét + nói giảm thời gian nhập từ 30–60 giây xuống 3–5 giây mỗi món."
+        },
+        {
+          "icon": "🇻🇳",
+          "title": "Bản địa hóa tiếng Việt",
+          "text": "Hiểu cách nói như “cuối tháng này” hoặc “nửa năm nữa”."
+        },
+        {
+          "icon": "👤",
+          "title": "Xác nhận bởi con người",
+          "text": "AI gợi ý, người dùng xác nhận; rủi ro nhận sai trở nên kiểm soát được."
+        },
+        {
+          "icon": "🧩",
+          "title": "Một engine cho B2C/B2B",
+          "text": "Một kiến trúc có thể phục vụ gia đình trước và tiệm nhỏ sau."
+        }
+      ],
+      "photoLabel": "UX ấm áp + market fit thực tế"
+    },
+    {
+      "type": "validation",
+      "marker": "Kiểm chứng",
+      "eyebrow": "Insight khách hàng và chuyên gia",
+      "title": "Kiểm chứng chỉ ra MVP rõ ràng: nhắc hạn với công sức nhập liệu gần bằng 0.",
+      "subtitle": "Kết quả phỏng vấn và phản hồi chuyên gia đều ủng hộ một điểm vào hẹp trước khi mở rộng sang quản lý kho sâu hơn.",
+      "bigNumber": "14",
+      "bigLabel": "phản hồi phỏng vấn được phân tích",
+      "insights": [
+        {
+          "title": "Nỗi đau có thật",
+          "text": "Đa số từng gặp đồ hết hạn hoặc lãng phí, đặc biệt là thực phẩm, thuốc, mỹ phẩm và TPCN."
+        },
+        {
+          "title": "Công cụ thủ công rất mong manh",
+          "text": "Trí nhớ, ghi chú, giấy và Excel không tạo được cảnh báo tự động."
+        },
+        {
+          "title": "Sản phẩm liên quan sức khỏe quan trọng",
+          "text": "Thực phẩm và thuốc là các nhóm được nhắc nhiều nhất khi nói về hạn sử dụng."
+        },
+        {
+          "title": "Adoption phụ thuộc vào sự đơn giản",
+          "text": "Người dùng thấy nhắc hạn hữu ích, nhưng sẽ từ chối nếu nhập liệu quá nhiều."
+        },
+        {
+          "title": "Gợi ý chuyên gia",
+          "text": "Nên bắt đầu với gia đình có con nhỏ, người dùng thuốc thường xuyên và tính năng nhắc hạn."
+        }
+      ]
+    },
+    {
+      "type": "strategy",
+      "marker": "Tiềm năng kinh doanh",
+      "eyebrow": "Go-to-market và khả năng mở rộng",
+      "title": "Mô hình có thể đi từ thói quen gia đình sang commerce và doanh thu micro-SaaS.",
+      "subtitle": "MVP tập trung tạo tần suất sử dụng; sau đó monetization mở rộng mà không cần đổi engine lõi.",
+      "strategies": [
+        {
+          "tag": "B2C",
+          "title": "Freemium app",
+          "text": "Bắt đầu với nhắc hạn miễn phí và giới hạn số item để mở rộng adoption."
+        },
+        {
+          "tag": "Premium",
+          "title": "Family sync",
+          "text": "Thu phí cho đồng bộ gia đình, nhiều thiết bị và nhắc chung."
+        },
+        {
+          "tag": "Commerce",
+          "title": "Affiliate mua lại",
+          "text": "Gợi ý Shopee, GrabMart hoặc siêu thị khi sản phẩm đã hết."
+        },
+        {
+          "tag": "B2B",
+          "title": "Micro-SaaS",
+          "text": "Cung cấp luồng quản lý date bằng smartphone cho tiệm nhỏ với 100k–200k/tháng."
+        },
+        {
+          "tag": "Đối tác",
+          "title": "Hệ sinh thái bán lẻ",
+          "text": "Hợp tác cửa hàng, siêu thị và thương hiệu smart home để tăng trưởng."
+        },
+        {
+          "tag": "Defense",
+          "title": "Giảm rủi ro",
+          "text": "Kiểm soát chi phí API, độ chính xác AI và thói quen lười cập nhật."
+        }
+      ]
+    },
+    {
+      "type": "closing",
+      "marker": "Tầm nhìn thị trường",
+      "eyebrow": "Luận điểm cuối",
+      "title": "Đây không chỉ là app tồn kho — mà là cửa vào thị trường quản lý gia đình thông minh hơn.",
+      "subtitle": "Smart Inventory biến một vấn đề vô hình hằng ngày thành thói quen tự động, rồi mở rộng từ chăm sóc gia đình sang commerce và vận hành tiệm nhỏ.",
+      "quote": "Cơ hội thị trường thắng cuộc là cơ hội khiến việc quản lý gia đình có trách nhiệm trở nên nhẹ nhàng.",
+      "pillars": [
+        {
+          "title": "Nỗi đau rõ",
+          "text": "Lãng phí, rủi ro sức khỏe và đồ bị quên xuất hiện trong thói quen gia đình hằng ngày."
+        },
+        {
+          "title": "Logic adoption rõ",
+          "text": "AI scan + voice xử lý lý do lớn nhất khiến người dùng bỏ công cụ thủ công."
+        },
+        {
+          "title": "Đường tăng trưởng rõ",
+          "text": "B2C, affiliate commerce và Micro-POS cùng phát triển từ một engine lõi."
+        }
       ]
     }
   ]
