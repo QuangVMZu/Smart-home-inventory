@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart Home Inventory App presentation deck" />
+  <title>Smart Home Inventory App — Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="light">
+  <a class="skip-link" href="#slideStage">Skip to presentation</a>
+
+  <main class="presentation-shell" aria-label="Smart Home Inventory App presentation">
+    <header class="topbar" aria-label="Presentation controls">
+      <div class="brand-lockup" aria-label="Presentation title">
+        <span class="brand-mark" aria-hidden="true">⌂</span>
+        <div>
+          <strong data-ui="brand">Smart Inventory</strong>
+          <small data-ui="course">Startup Defense Deck</small>
+        </div>
+      </div>
+
+      <div class="toolbar-actions">
+        <label class="control-group" for="languageSelect">
+          <span data-ui="languageLabel">Language</span>
+          <select id="languageSelect" aria-label="Choose presentation language"></select>
+        </label>
+
+        <label class="control-group" for="themeSelect">
+          <span data-ui="themeLabel">Theme</span>
+          <select id="themeSelect" aria-label="Choose presentation theme"></select>
+        </label>
+
+        <button id="fullscreenBtn" class="icon-button" type="button" aria-label="Toggle fullscreen">
+          <span aria-hidden="true">⛶</span>
+          <span data-ui="fullscreen">Fullscreen</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="slideStage" class="slide-stage" aria-live="polite" tabindex="-1">
+      <article id="slide" class="slide" aria-roledescription="slide"></article>
+    </section>
+
+    <footer class="bottombar" aria-label="Slide navigation">
+      <button id="prevBtn" class="nav-button" type="button">
+        <span aria-hidden="true">←</span>
+        <span data-ui="previous">Previous</span>
+      </button>
+
+      <div class="progress-panel" aria-label="Slide progress">
+        <div class="slide-counter"><span id="currentSlide">1</span><span>/</span><span id="totalSlides">12</span></div>
+        <div class="progress-track" aria-hidden="true"><span id="progressBar" class="progress-bar"></span></div>
+        <p id="slideIndicator" class="slide-indicator">Cover</p>
+      </div>
+
+      <button id="nextBtn" class="nav-button" type="button">
+        <span data-ui="next">Next</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
